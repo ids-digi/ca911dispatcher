@@ -1,8 +1,8 @@
 const data = {
-    "url": "your-url-here",
-    "slug": "Story slug",
+    "url": "911-dispatcher-bloomington-police",
+    "slug": "911 Dispatcher",
     "headline": "The voice ‘never seen,’ but ‘always heard’ in 911 calls",
-    "title": "Buildout Template",
+    "title": "911 Dispatcher",
     "pub_date": "December 3, 2026",
     "bylines": {
         "By": {
