@@ -8,9 +8,9 @@ const data = {
         "By": {
             "name": "Deshna Venkatachalam",
             "email": "devenkat@iu.edu",
-            "twitter": "TBD",
-            "pfp": "https://pbs.twimg.com/profile_images/1499562155896619014/CUD2EvuV_400x400.jpg",
-            "bio": "TBD"
+            "twitter": "deshnavenkat",
+            "pfp": "https://s3.amazonaws.com/snwceomedia/ids/b4d3cf06-b624-469a-8358-56c7e0078107.original.jpg",
+            "bio": "Deshna has worked for the IDS since Fall 2024 and currently serves as a news editor."
         },
         "Design and development by": {
             "name": "Lillie Donato",
