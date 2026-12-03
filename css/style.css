@@ -49,7 +49,7 @@ h2 {
   max-width: var(--width-lg);
   /* text color */
   color: white;
-  text-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+  text-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
 }
 
 .headline-container {
@@ -125,6 +125,10 @@ No media query for `xs` since this is the default */
     content: 'M';
     color: black;
   }
+
+  h1, h2 {
+    text-align: left;
+  }
 }
 
 /* Large devices (desktops, 992px and up) */
@@ -136,6 +140,10 @@ No media query for `xs` since this is the default */
   .helper::after {
     content: 'L';
     color: white;
+  }
+
+  .headline-container {
+    left: 4rem
   }
 }
 
